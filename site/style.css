@@ -40,9 +40,15 @@ a { color: var(--accent); }
 a:hover { color: var(--accent-dark); }
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   border-bottom: 1px solid var(--bg-alt);
   background: var(--bg);
 }
+
+/* Keep anchored headings from hiding under the sticky header */
+section { scroll-margin-top: 5rem; }
 
 .site-header .wrap {
   display: flex;

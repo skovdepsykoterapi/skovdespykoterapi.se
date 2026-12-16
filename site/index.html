@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Skövde Psykoterapi – Marie Johansson</title>
   <meta name="description" content="Psykoterapi i Skövde. Samtalsterapi för vuxna med Marie Johansson. Kontakta mig för att boka en första tid.">
+  <!-- Remove noindex when the placeholder text is replaced with real content -->
+  <meta name="robots" content="noindex">
   <link rel="canonical" href="https://skovdepsykoterapi.se/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Skövde Psykoterapi – Marie Johansson">
   <meta property="og:description" content="Psykoterapi i Skövde. Kontakta mig för att boka en första tid.">
   <meta property="og:url" content="https://skovdepsykoterapi.se/">
   <meta property="og:locale" content="sv_SE">
+  <meta property="og:site_name" content="Skövde Psykoterapi">
+  <!-- TODO: add og:image (1200x630) once the design is ready -->
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -20,7 +25,20 @@
     "url": "https://skovdepsykoterapi.se/",
     "email": "Marie.Johansson@skovdepsykoterapi.se",
     "founder": { "@type": "Person", "name": "Marie Johansson" },
-    "areaServed": "Skövde"
+    "areaServed": "Skövde",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Storgatan 46",
+      "postalCode": "541 30",
+      "addressLocality": "Skövde",
+      "addressCountry": "SE"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
   }
   </script>
 </head>
@@ -31,6 +49,7 @@
       <nav>
         <a href="#om-mig">Om mig</a>
         <a href="#terapi">Terapi</a>
+        <a href="#praktiskt">Praktiskt</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
     </div>
@@ -48,7 +67,10 @@
     <section id="om-mig">
       <div class="wrap">
         <h2>Om mig</h2>
-        <p>Jag heter Marie Johansson. [Platshållare: utbildning, legitimation, erfarenhet och hur du arbetar.]</p>
+        <!-- TODO: photo of Marie -->
+        <p>Jag heter Marie Johansson och är legitimerad psykoterapeut. [Platshållare: utbildning och var den är gjord.]</p>
+        <p>[Platshållare: erfarenhet, tidigare arbetsplatser.]</p>
+        <p>[Platshållare: hur du arbetar och vilken terapiform du utgår från.]</p>
       </div>
     </section>
 
@@ -64,7 +86,25 @@
       </div>
     </section>
 
-    <section id="kontakt">
+    <section id="praktiskt">
+      <div class="wrap">
+        <h2>Praktiskt</h2>
+        <dl class="contact">
+          <dt>Pris</dt>
+          <dd>[Platshållare: pris per samtal]</dd>
+          <dt>Samtalets längd</dt>
+          <dd>[Platshållare: t.ex. 45 minuter]</dd>
+          <dt>Avbokning</dt>
+          <dd>[Platshållare: avbokningsregler]</dd>
+          <dt>Frikort och försäkring</dt>
+          <dd>[Platshållare: gäller frikort? tar du emot via försäkringsbolag?]</dd>
+          <dt>Tider</dt>
+          <dd>Vardagar 08–17</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="kontakt" class="alt">
       <div class="wrap">
         <h2>Kontakt</h2>
         <p>Välkommen att höra av dig för att boka en tid eller ställa frågor.</p>
@@ -74,7 +114,7 @@
           <dt>Telefon</dt>
           <dd>Kommer snart</dd>
           <dt>Adress</dt>
-          <dd>Kommer snart</dd>
+          <dd>Storgatan 46, 541 30 Skövde</dd>
         </dl>
         <p class="note">Skicka inga känsliga uppgifter om din hälsa via e-post.</p>
       </div>
