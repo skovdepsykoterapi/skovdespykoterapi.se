@@ -16,6 +16,7 @@
   <meta property="og:site_name" content="Skövde Psykoterapi">
   <!-- TODO: add og:image (1200x630) once the design is ready -->
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
@@ -24,6 +25,7 @@
     "name": "Skövde Psykoterapi",
     "url": "https://skovdepsykoterapi.se/",
     "email": "Marie.Johansson@skovdepsykoterapi.se",
+    "telephone": "+46793480768",
     "founder": { "@type": "Person", "name": "Marie Johansson" },
     "areaServed": "Skövde",
     "address": {
@@ -45,78 +47,111 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="/">Skövde Psykoterapi</a>
+      <a class="logo" href="#top">
+        <!-- TODO: replace with the real logo -->
+        <svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="16" stroke="#3F5E4C" stroke-width="1.5"/><path d="M17 26c0-7 0-11 6-15M17 26c0-5-1-8-6-10" stroke="#3F5E4C" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Skövde Psykoterapi
+      </a>
       <nav>
         <a href="#om-mig">Om mig</a>
         <a href="#terapi">Terapi</a>
         <a href="#praktiskt">Praktiskt</a>
-        <a href="#kontakt">Kontakt</a>
+        <a class="button" href="#kontakt">Boka en tid</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section id="top" class="hero">
       <div class="wrap">
-        <h1>Psykoterapi i Skövde</h1>
-        <p class="lead">[Platshållare: en eller två meningar om vad du erbjuder och vem du vänder dig till.]</p>
-        <a class="button" href="#kontakt">Boka en tid</a>
+        <div class="hero-text">
+          <p class="eyebrow">Marie Johansson · Legitimerad psykoterapeut</p>
+          <h1>Psykoterapi i Skövde</h1>
+          <p class="lead">[Platshållare: en eller två meningar om vad du erbjuder och vem du vänder dig till.]</p>
+          <div class="hero-actions">
+            <a class="button" href="#kontakt">Boka en tid</a>
+            <a class="text-link" href="#terapi">Läs mer om terapin →</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <!-- TODO: replace with <img src="marie.jpg" alt="Marie Johansson"> styled like the placeholder -->
+          <div class="portrait-placeholder">Foto på Marie</div>
+        </div>
       </div>
     </section>
 
-    <section id="om-mig">
-      <div class="wrap">
-        <h2>Om mig</h2>
-        <!-- TODO: photo of Marie -->
-        <p>Jag heter Marie Johansson och är legitimerad psykoterapeut. [Platshållare: utbildning och var den är gjord.]</p>
-        <p>[Platshållare: erfarenhet, tidigare arbetsplatser.]</p>
-        <p>[Platshållare: hur du arbetar och vilken terapiform du utgår från.]</p>
+    <section id="om-mig" class="section about">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Om mig</p>
+          <h2>Hej, jag heter Marie</h2>
+        </div>
+        <div class="about-text">
+          <p class="intro">Jag heter Marie Johansson och är legitimerad psykoterapeut. [Platshållare: utbildning och var den är gjord.]</p>
+          <p>[Platshållare: erfarenhet, tidigare arbetsplatser.]</p>
+          <p>[Platshållare: hur du arbetar och vilken terapiform du utgår från.]</p>
+        </div>
       </div>
     </section>
 
-    <section id="terapi" class="alt">
+    <section id="terapi" class="section therapy">
       <div class="wrap">
-        <h2>Terapi</h2>
-        <p>[Platshållare: vilka former av terapi du erbjuder, vilka problem du arbetar med och hur ett första samtal går till.]</p>
-        <ul>
-          <li>[Platshållare: t.ex. individuell terapi]</li>
-          <li>[Platshållare: t.ex. parterapi]</li>
-          <li>[Platshållare: t.ex. handledning]</li>
+        <p class="eyebrow">Terapi</p>
+        <h2>Det här kan vi arbeta med</h2>
+        <p class="intro-text">[Platshållare: vilka former av terapi du erbjuder, vilka problem du arbetar med och hur ett första samtal går till.]</p>
+        <ul class="cards">
+          <li class="card">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5E4C" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div>
+            <h3>[Individuell terapi]</h3>
+            <p>[Platshållare: en mening om formen.]</p>
+          </li>
+          <li class="card">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5E4C" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><circle cx="16" cy="8" r="3.2"/><path d="M2 20c.8-3 3-5 6-5s5.2 2 6 5M14 15.2c.6-.1 1.3-.2 2-.2 3 0 5.2 2 6 5"/></svg></div>
+            <h3>[Parterapi]</h3>
+            <p>[Platshållare: en mening om formen.]</p>
+          </li>
+          <li class="card">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3F5E4C" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="17" r="3"/></svg></div>
+            <h3>[Handledning]</h3>
+            <p>[Platshållare: en mening om formen.]</p>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section id="praktiskt">
-      <div class="wrap">
-        <h2>Praktiskt</h2>
-        <dl class="contact">
-          <dt>Pris</dt>
-          <dd>[Platshållare: pris per samtal]</dd>
-          <dt>Samtalets längd</dt>
-          <dd>[Platshållare: t.ex. 45 minuter]</dd>
-          <dt>Avbokning</dt>
-          <dd>[Platshållare: avbokningsregler]</dd>
-          <dt>Frikort och försäkring</dt>
-          <dd>[Platshållare: gäller frikort? tar du emot via försäkringsbolag?]</dd>
-          <dt>Tider</dt>
-          <dd>Vardagar 08–17</dd>
+    <section id="praktiskt" class="section practical">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Praktiskt</p>
+          <h2>Bra att veta</h2>
+          <p>Har du frågor om något här är du välkommen att höra av dig.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Pris</dt><dd>[Platshållare: pris per samtal]</dd></div>
+          <div><dt>Samtalets längd</dt><dd>[Platshållare: t.ex. 45 minuter]</dd></div>
+          <div><dt>Avbokning</dt><dd>[Platshållare: avbokningsregler]</dd></div>
+          <div><dt>Frikort och försäkring</dt><dd>[Platshållare: gäller frikort? tar du emot via försäkringsbolag?]</dd></div>
+          <div class="wide"><dt>Tider</dt><dd>Vardagar 08–17</dd></div>
         </dl>
       </div>
     </section>
 
-    <section id="kontakt" class="alt">
-      <div class="wrap">
-        <h2>Kontakt</h2>
-        <p>Välkommen att höra av dig för att boka en tid eller ställa frågor.</p>
-        <dl class="contact">
-          <dt>E-post</dt>
-          <dd><a href="mailto:Marie.Johansson@skovdepsykoterapi.se">Marie.Johansson@skovdepsykoterapi.se</a></dd>
-          <dt>Telefon</dt>
-          <dd>Kommer snart</dd>
-          <dt>Adress</dt>
-          <dd>Storgatan 46, 541 30 Skövde</dd>
-        </dl>
-        <p class="note">Skicka inga känsliga uppgifter om din hälsa via e-post.</p>
+    <section id="kontakt" class="contact-section">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Ta första steget</h2>
+          <p class="lead">Välkommen att höra av dig för att boka en tid eller ställa frågor.</p>
+          <a class="button button-light" href="tel:+46793480768">Ring 079 348 07 68</a>
+        </div>
+        <div class="contact-card">
+          <dl>
+            <div><dt>Telefon</dt><dd><a href="tel:+46793480768">079 348 07 68</a></dd></div>
+            <div><dt>E-post</dt><dd><a href="mailto:Marie.Johansson@skovdepsykoterapi.se">Marie.Johansson@skovdepsykoterapi.se</a></dd></div>
+            <div><dt>Adress</dt><dd>Storgatan 46, 541 30 Skövde</dd></div>
+          </dl>
+          <p class="note">Skicka inga känsliga uppgifter om din hälsa via e-post.</p>
+        </div>
       </div>
     </section>
   </main>
